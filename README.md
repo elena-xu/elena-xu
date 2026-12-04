@@ -1,10 +1,9 @@
 Hi, I’m @elena-xu 👋 
 - 🏫 I’m a student at the University of Waterloo studying Systems Design Engineering
-- 🌱 Currently learning HTML/CSS and Javascript as well as creating my personal website
-- 👩‍💻 I'm interested in UI/UX, mobile and web interface design 
-- ⬅️ Prev @ CIHI
+- 🌱 Currently exploring the space between design and code 
+- ⬅️ Prev Product Design Engineer @ StackAdapt
 
-🔍 I’m seeking Fall 2023 internship/co-op opportunities 
+🔍 I’m seeking 2027 new grad opportunities! 
 
 📧 You can reach me through email: e3xu@uwaterloo.ca
 
